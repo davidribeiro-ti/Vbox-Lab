@@ -2,6 +2,8 @@
 
 Ferramenta completa, leve e intuitiva em Python (**apenas biblioteca padrão**) para automatizar máquinas virtuais no **VirtualBox** com `VBoxManage`.
 
+![Preview do menu interativo do vbox-lab](assets/preview.png)
+
 ## Recursos
 
 - **Catálogo de Distros + Download automático com SHA256**: Debian 8 (Jessie), openSUSE Leap 15.6, openSUSE Tumbleweed, Debian 12, Debian atual, Ubuntu 24.04 LTS e Alpine Linux.
