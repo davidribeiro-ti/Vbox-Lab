@@ -1,0 +1,24 @@
+{
+  "description": "Perfil leve (1 vCPU, 1 GB RAM, NAT + SSH) — ideal para Jessie/Alpine",
+  "cpus": 1,
+  "memory_mb": 1024,
+  "vram_mb": 16,
+  "group": "/vbox-lab",
+  "start_type": "headless",
+  "networks": [
+    {
+      "slot": 1,
+      "type": "nat"
+    }
+  ],
+  "port_forwards": [
+    {
+      "slot": 1,
+      "name": "ssh",
+      "protocol": "tcp",
+      "host_ip": "127.0.0.1",
+      "host_port": 2222,
+      "guest_port": 22
+    }
+  ]
+}

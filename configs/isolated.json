@@ -1,0 +1,16 @@
+{
+  "description": "Rede interna isolada (sem internet — testes de rede/segurança)",
+  "cpus": 1,
+  "memory_mb": 1024,
+  "vram_mb": 16,
+  "group": "/vbox-lab/isolated",
+  "start_type": "headless",
+  "networks": [
+    {
+      "slot": 1,
+      "type": "intnet",
+      "adapter": "vbox-lab-internal"
+    }
+  ],
+  "port_forwards": []
+}

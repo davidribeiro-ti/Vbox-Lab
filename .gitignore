@@ -1,0 +1,13 @@
+# Imagens ISO baixadas localmente (arquivos grandes)
+isos/*.iso
+isos/*.part
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

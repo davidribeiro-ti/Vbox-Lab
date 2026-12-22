@@ -1,0 +1,29 @@
+{
+  "description": "Perfil padrão de desenvolvimento (2 vCPU, 2 GB RAM, NAT + Host-Only)",
+  "cpus": 2,
+  "memory_mb": 2048,
+  "vram_mb": 16,
+  "group": "/vbox-lab",
+  "start_type": "headless",
+  "networks": [
+    {
+      "slot": 1,
+      "type": "nat"
+    },
+    {
+      "slot": 2,
+      "type": "hostonly",
+      "adapter": "VirtualBox Host-Only Ethernet Adapter"
+    }
+  ],
+  "port_forwards": [
+    {
+      "slot": 1,
+      "name": "ssh",
+      "protocol": "tcp",
+      "host_ip": "127.0.0.1",
+      "host_port": 2222,
+      "guest_port": 22
+    }
+  ]
+}
