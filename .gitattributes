@@ -1,0 +1,18 @@
+# Padronização de quebras de linha entre Windows e Linux
+* text=auto
+
+# Scripts shell precisam ser sempre LF para rodar corretamente nas VMs Linux
+*.sh text eol=lf
+
+# Scripts batch do Windows precisam ser CRLF
+*.bat text eol=crlf
+
+# Código e documentação em LF
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# Arquivos binários
+*.png binary
+*.jpg binary
+*.ico binary

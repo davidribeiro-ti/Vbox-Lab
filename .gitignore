@@ -1,13 +1,34 @@
-# Imagens ISO baixadas localmente (arquivos grandes)
-isos/*.iso
-isos/*.part
+# Imagens ISO baixadas localmente (arquivos grandes) — mantém apenas .gitkeep
+isos/*
+!isos/.gitkeep
+
+# Estado local das VMs/templates do usuário (use templates.example.json como modelo)
+templates.json
+
+# Discos, exports e logs do VirtualBox
+*.vdi
+*.vmdk
+*.vhd
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+*.log
 
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
+venv/
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Sistema operacional
 .DS_Store
 Thumbs.db
+desktop.ini

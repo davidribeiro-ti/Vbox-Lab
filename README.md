@@ -36,22 +36,26 @@ Rode sem argumentos para abrir o **menu interativo**:
 
 ```text
 vbox-lab/
-├── distros.json                # Catálogo de distros (ISOs + SHA256 + unattended)
-├── templates.json              # Cadastro das VMs base prontas para Linked Clone
-├── isos/                       # Cache local das ISOs baixadas
+├── assets/
+│   └── preview.png             # Preview do menu interativo
 ├── configs/
 │   ├── dev.json                # 2 vCPU, 2 GB RAM, NAT + Host-Only
 │   ├── minimal.json            # 1 vCPU, 1 GB RAM, NAT (ideal para Jessie/Alpine)
 │   ├── server.json             # 2 vCPU, 4 GB RAM, NAT + Host-Only
 │   └── isolated.json           # 1 vCPU, 1 GB RAM, rede interna isolada (sem internet)
+├── isos/                       # Cache local das ISOs baixadas (ignorado pelo Git)
 ├── scripts/
 │   └── post_install/
 │       ├── debian-jessie.sh    # Fix archive.debian.org + utilitários básicos
 │       ├── opensuse.sh         # Refresh + instalação via zypper
 │       ├── debian-ubuntu.sh    # Atualização + utilitários via apt
 │       └── example-setup.sh    # Modelo genérico
+├── distros.json                # Catálogo de distros (ISOs + SHA256 + unattended)
+├── templates.example.json      # Modelo de cadastro de templates (templates.json é local)
 ├── lab.py                      # CLI principal + menu interativo estilizado
 ├── lab.bat                     # Atalho Windows (UTF-8)
+├── .gitignore                  # Ignora ISOs, discos virtuais e estado local
+├── .gitattributes              # Garante LF em scripts .sh e CRLF em .bat
 └── README.md                   # Este guia
 ```
 

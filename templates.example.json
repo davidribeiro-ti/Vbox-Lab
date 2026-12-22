@@ -1,0 +1,12 @@
+{
+  "debian-jessie": {
+    "vm_name": "tpl-debian-jessie",
+    "snapshot": "clean-base",
+    "description": "Exemplo: Debian 8 (Jessie) preparado para Linked Clones"
+  },
+  "opensuse-leap": {
+    "vm_name": "tpl-opensuse-leap",
+    "snapshot": "clean-base",
+    "description": "Exemplo: openSUSE Leap 15.6 preparado para Linked Clones"
+  }
+}
